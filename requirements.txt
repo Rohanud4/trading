@@ -1,0 +1,7 @@
+Flask
+Flask-CORS
+langchain
+langchain-core
+google-generativeai
+Pillow
+python-dotenv
